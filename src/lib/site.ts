@@ -6,9 +6,9 @@ export const site = {
   tagline: "Your Partner in Health, Wellness & Innovation",
   description:
     "ADAA Healthcare Co. is a leading provider of high-quality medical devices, medicines, nutritional supplements, skincare and derma cosmetics.",
-  phone: "+974 77371964",
-  phoneRaw: "+97477371964",
-  whatsapp: "https://wa.me/97477371964",
+  phone: "+974 7786 7864",
+  phoneRaw: "+97477867864",
+  whatsapp: "https://wa.me/97477867864",
   email: "info@adaahealthcareco.com",
   address:
     "Bldg No 213, Floor 1, Block 3, Street 330, Zone 44, Doha, Qatar",
