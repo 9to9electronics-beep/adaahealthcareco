@@ -85,7 +85,7 @@ export const categories: Category[] = [
     tagline: "Results-driven routines for every skin type",
     description:
       "Transform your skincare offering with premium products crafted for exceptional quality and results — solutions that cater to every skincare need, from daily care to targeted treatment.",
-    image: `${IMG}/skincare.webp`,
+    image: `${IMG}/skincare.jpg`,
     features: [
       "Dermatologist-tested formulas",
       "Targeted serums and moisturisers",

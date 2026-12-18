@@ -69,7 +69,7 @@ export default function ProductsPage() {
           </div>
           <div className="order-1 overflow-hidden rounded-3xl lg:order-2">
             <Image
-              src="/images/care-team.jpg"
+              src="/images/quality.jpg"
               alt="Quality control"
               width={1024}
               height={682}

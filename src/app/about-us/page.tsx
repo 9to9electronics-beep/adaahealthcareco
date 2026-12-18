@@ -33,7 +33,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl">
             <Image
-              src="/images/care-team.jpg"
+              src="/images/lab.jpg"
               alt="ADAA Healthcare Co."
               width={1024}
               height={682}

@@ -102,6 +102,7 @@ export function SiteFooter() {
               {site.domain}
             </a>
           </p>
+          <p>Photography via Unsplash</p>
         </div>
       </div>
     </footer>
