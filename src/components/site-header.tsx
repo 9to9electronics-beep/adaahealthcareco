@@ -18,6 +18,24 @@ export function SiteHeader() {
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
+    <>
+    <div className="flex items-center justify-between gap-3 bg-slate-950 px-4 py-2 text-xs text-slate-300 md:hidden">
+      <a
+        href={`tel:${site.phoneRaw}`}
+        className="flex min-h-8 items-center gap-1.5 font-semibold text-white"
+      >
+        <Phone className="size-3.5 text-teal-400" />
+        {site.phone}
+      </a>
+      <a
+        href={`mailto:${site.email}`}
+        className="flex min-h-8 items-center gap-1.5"
+      >
+        <Mail className="size-3.5 text-teal-400" />
+        Email us
+      </a>
+    </div>
+
     <header className="sticky top-0 z-50 w-full">
       <div className="hidden bg-slate-950 text-slate-300 md:block">
         <div className="mx-auto flex h-10 max-w-7xl items-center justify-between px-6 text-xs">
@@ -45,7 +63,7 @@ export function SiteHeader() {
       </div>
 
       <div className="border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/85">
-        <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-6 py-3">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 md:h-18 md:gap-6 md:px-6">
           <Link href="/" aria-label={site.name} className="flex items-center gap-2.5">
             <LogoMark size={40} />
             <span className="flex flex-col leading-none">
@@ -117,7 +135,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-2">
             <Link
               href="/contact-us"
-              className="hidden rounded-full bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-teal-600/25 transition-colors hover:bg-teal-700 sm:inline-flex"
+              className="hidden min-h-11 items-center rounded-full bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-teal-600/25 transition-colors hover:bg-teal-700 sm:inline-flex"
             >
               Enquire Now
             </Link>
@@ -140,7 +158,7 @@ export function SiteHeader() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-xl px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+                  className="flex min-h-11 items-center rounded-xl px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
                 >
                   {link.label}
                 </Link>
@@ -154,7 +172,7 @@ export function SiteHeader() {
                     key={c.slug}
                     href={`/products/${c.slug}`}
                     onClick={() => setMobileOpen(false)}
-                    className="block rounded-xl px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+                    className="block flex min-h-11 items-center rounded-xl px-3 py-3 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
                   >
                     {c.name}
                   </Link>
@@ -162,7 +180,7 @@ export function SiteHeader() {
               </div>
               <a
                 href={`tel:${site.phoneRaw}`}
-                className="mt-3 flex items-center gap-2 px-3 text-sm font-semibold text-teal-700 dark:text-teal-400"
+                className="mt-3 flex min-h-11 items-center gap-2 px-3 text-sm font-semibold text-teal-700 dark:text-teal-400"
               >
                 <Phone className="size-4" /> {site.phone}
               </a>
@@ -171,5 +189,6 @@ export function SiteHeader() {
         )}
       </div>
     </header>
+    </>
   );
 }

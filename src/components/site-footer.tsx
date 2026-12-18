@@ -7,7 +7,7 @@ import { categories, site } from "@/lib/site";
 export function SiteFooter() {
   return (
     <footer className="bg-slate-950 text-slate-300">
-      <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 md:py-16 lg:grid-cols-4">
         <div>
           <LogoFull className="w-40" />
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">
@@ -46,10 +46,10 @@ export function SiteFooter() {
             Useful Links
           </h3>
           <ul className="mt-5 space-y-3 text-sm">
-            <li><Link className="hover:text-teal-400" href="/about-us">About Us</Link></li>
-            <li><Link className="hover:text-teal-400" href="/products">Products</Link></li>
-            <li><Link className="hover:text-teal-400" href="/contact-us">Contact Us</Link></li>
-            <li><Link className="hover:text-teal-400" href="/privacy-policy">Privacy Policy</Link></li>
+            <li><Link className="break-all hover:text-teal-400" href="/about-us">About Us</Link></li>
+            <li><Link className="break-all hover:text-teal-400" href="/products">Products</Link></li>
+            <li><Link className="break-all hover:text-teal-400" href="/contact-us">Contact Us</Link></li>
+            <li><Link className="break-all hover:text-teal-400" href="/privacy-policy">Privacy Policy</Link></li>
           </ul>
         </div>
 
@@ -60,7 +60,7 @@ export function SiteFooter() {
           <ul className="mt-5 space-y-3 text-sm">
             {categories.map((c) => (
               <li key={c.slug}>
-                <Link className="hover:text-teal-400" href={`/products/${c.slug}`}>
+                <Link className="break-all hover:text-teal-400" href={`/products/${c.slug}`}>
                   {c.name}
                 </Link>
               </li>
@@ -75,31 +75,31 @@ export function SiteFooter() {
           <ul className="mt-5 space-y-4 text-sm">
             <li className="flex gap-3">
               <Phone className="mt-0.5 size-4 shrink-0 text-teal-400" />
-              <a href={`tel:${site.phoneRaw}`} className="hover:text-teal-400">
+              <a href={`tel:${site.phoneRaw}`} className="break-all hover:text-teal-400">
                 {site.phone}
               </a>
             </li>
             <li className="flex gap-3">
               <Mail className="mt-0.5 size-4 shrink-0 text-teal-400" />
-              <a href={`mailto:${site.email}`} className="hover:text-teal-400">
+              <a href={`mailto:${site.email}`} className="break-all hover:text-teal-400">
                 {site.email}
               </a>
             </li>
             <li className="flex gap-3">
               <MapPin className="mt-0.5 size-4 shrink-0 text-teal-400" />
-              <span>{site.address}</span>
+              <span className="break-words">{site.address}</span>
             </li>
           </ul>
         </div>
       </div>
 
       <div className="border-t border-slate-800/80">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-6 text-xs text-slate-500 sm:flex-row">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 py-6 text-xs sm:px-6 text-slate-500 sm:flex-row">
           <p>
             © {new Date().getFullYear()} {site.name}. All Rights Reserved.
           </p>
           <p>
-            <a href={site.domain} className="hover:text-teal-400">
+            <a href={site.domain} className="break-all hover:text-teal-400">
               {site.domain}
             </a>
           </p>

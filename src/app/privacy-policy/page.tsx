@@ -49,8 +49,8 @@ export default function PrivacyPage() {
         crumbs={[{ href: "/", label: "Home" }, { href: "/privacy-policy", label: "Privacy Policy" }]}
       />
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto max-w-3xl px-6">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <div className="space-y-10">
             {sections.map((s, i) => (
               <section key={s.title}>

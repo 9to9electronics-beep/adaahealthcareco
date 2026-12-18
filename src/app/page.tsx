@@ -60,28 +60,28 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-slate-950/40" />
         </div>
 
-        <div className="relative mx-auto max-w-7xl px-6 py-24 sm:py-32">
+        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:py-32">
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-4 py-1.5 text-xs font-semibold tracking-[0.2em] text-teal-300 uppercase">
               We are here for your care
             </span>
-            <h1 className="mt-6 text-4xl font-bold tracking-tight text-balance text-white sm:text-6xl">
+            <h1 className="mt-6 text-[2rem] font-bold tracking-tight text-balance text-white sm:text-5xl lg:text-6xl">
               Your Partner in Health, Wellness &amp; Innovation
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-300 sm:text-lg">
               Discover a diverse selection of high-quality medical devices,
               skincare products, nutritional supplements and more.
             </p>
-            <div className="mt-9 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link
                 href="/products"
-                className="inline-flex items-center gap-2 rounded-full bg-teal-500 px-6 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-teal-400"
+                className="inline-flex items-center gap-2 min-h-11 rounded-full bg-teal-500 px-6 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-teal-400"
               >
                 Explore Products <ArrowRight className="size-4" />
               </Link>
               <Link
                 href="/contact-us"
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+                className="inline-flex items-center gap-2 min-h-11 rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
               >
                 Contact Us
               </Link>
@@ -92,8 +92,8 @@ export default function HomePage() {
         <div className="relative border-t border-white/10">
           <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px bg-white/10 sm:grid-cols-4">
             {stats.map((s) => (
-              <div key={s.label} className="bg-slate-950 px-6 py-8">
-                <p className="text-3xl font-bold text-teal-400">{s.value}</p>
+              <div key={s.label} className="bg-slate-950 px-4 py-6 sm:px-6 sm:py-8">
+                <p className="text-2xl font-bold text-teal-400 sm:text-3xl">{s.value}</p>
                 <p className="mt-1 text-sm text-slate-400">{s.label}</p>
               </div>
             ))}
@@ -101,8 +101,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-14">
           <div className="relative">
             <div className="overflow-hidden rounded-3xl">
               <Image
@@ -145,7 +145,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/about-us"
-              className="mt-9 inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-teal-600 dark:hover:bg-teal-500"
+              className="mt-9 inline-flex items-center gap-2 min-h-11 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-teal-600 dark:hover:bg-teal-500"
             >
               Contact Us <ArrowRight className="size-4" />
             </Link>
@@ -153,8 +153,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-slate-50 py-20 dark:bg-slate-900">
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="bg-slate-50 py-16 sm:py-20 dark:bg-slate-900">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <SectionHeading
             eyebrow="Our Products"
             title="Trust us to enhance your health and well-being"
@@ -186,8 +186,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <SectionHeading
             eyebrow="Why choose us"
             title="Healthcare partnerships built on reliability"

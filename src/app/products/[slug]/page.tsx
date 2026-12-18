@@ -52,8 +52,8 @@ export default async function CategoryPage({
         ]}
       />
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2">
           <div>
             <SectionHeading
               align="left"
@@ -74,7 +74,7 @@ export default async function CategoryPage({
             </ul>
             <Link
               href="/contact-us"
-              className="mt-9 inline-flex items-center gap-2 rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700"
+              className="mt-9 inline-flex items-center gap-2 rounded-full bg-teal-600 px-4 sm:px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700"
             >
               Book Now <ArrowRight className="size-4" />
             </Link>
@@ -91,8 +91,8 @@ export default async function CategoryPage({
         </div>
       </section>
 
-      <section className="bg-slate-50 py-20 dark:bg-slate-900">
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="bg-slate-50 py-16 sm:py-20 dark:bg-slate-900">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <SectionHeading
             eyebrow="Explore more"
             title="Other product ranges"

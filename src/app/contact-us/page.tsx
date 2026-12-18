@@ -27,8 +27,8 @@ export default function ContactPage() {
         crumbs={[{ href: "/", label: "Home" }, { href: "/contact-us", label: "Contact Us" }]}
       />
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[1fr_1.3fr]">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.3fr]">
           <div>
             <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
               Get in touch
@@ -55,12 +55,12 @@ export default function ContactPage() {
                     {d.href ? (
                       <a
                         href={d.href}
-                        className="mt-1 block text-sm font-medium text-slate-900 hover:text-teal-600 dark:text-white dark:hover:text-teal-400"
+                        className="mt-1 block break-all text-sm font-medium text-slate-900 hover:text-teal-600 dark:text-white dark:hover:text-teal-400"
                       >
                         {d.value}
                       </a>
                     ) : (
-                      <p className="mt-1 text-sm font-medium text-slate-900 dark:text-white">
+                      <p className="mt-1 break-words text-sm font-medium text-slate-900 dark:text-white">
                         {d.value}
                       </p>
                     )}

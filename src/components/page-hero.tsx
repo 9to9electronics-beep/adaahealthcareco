@@ -30,7 +30,7 @@ export function PageHero({
           <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-950/90 to-slate-950/60" />
         </div>
       )}
-      <div className="relative mx-auto max-w-7xl px-6 py-20 sm:py-24">
+      <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24">
         {crumbs.length > 0 && (
           <nav className="flex flex-wrap items-center gap-1.5 text-xs text-slate-400">
             {crumbs.map((c, i) => (
@@ -47,11 +47,11 @@ export function PageHero({
           <span className="h-px w-6 bg-teal-500" />
           {eyebrow}
         </span>
-        <h1 className="mt-4 max-w-3xl text-4xl font-bold tracking-tight text-balance text-white sm:text-5xl">
+        <h1 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-balance text-white sm:text-5xl">
           {title}
         </h1>
         {description && (
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-300">
+          <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
             {description}
           </p>
         )}

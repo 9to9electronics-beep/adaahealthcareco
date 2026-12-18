@@ -29,8 +29,8 @@ export default function AboutPage() {
         crumbs={[{ href: "/", label: "Home" }, { href: "/about-us", label: "About Us" }]}
       />
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl">
             <Image
               src="/images/lab.jpg"
@@ -77,8 +77,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-slate-50 py-20 dark:bg-slate-900">
-        <div className="mx-auto grid max-w-7xl gap-6 px-6 md:grid-cols-2">
+      <section className="bg-slate-50 py-16 sm:py-20 dark:bg-slate-900">
+        <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2">
           <div className="rounded-3xl border border-slate-200 bg-white p-9 dark:border-slate-800 dark:bg-slate-950">
             <span className="grid size-12 place-items-center rounded-2xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
               <Compass className="size-6" />
@@ -111,8 +111,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-white py-20 dark:bg-slate-950">
-        <div className="mx-auto max-w-7xl px-6">
+      <section className="bg-white py-16 sm:py-20 dark:bg-slate-950">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <SectionHeading
             eyebrow="Why ADAA"
             title="Built for clinics, retailers and everyday wellness"
