@@ -1,65 +1,220 @@
 import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  Globe2,
+  Lock,
+  ShieldCheck,
+  Sparkles,
+  Stethoscope,
+  Tag,
+} from "lucide-react";
 
-export default function Home() {
+import { CtaBand } from "@/components/cta-band";
+import { CategoryCard, SectionHeading } from "@/components/marketing";
+import { categories, site } from "@/lib/site";
+
+const usps = [
+  {
+    icon: Globe2,
+    title: "Worldwide Shipping",
+    text: "Global convenience with worldwide shipping, delivering your products safely to any destination.",
+  },
+  {
+    icon: Sparkles,
+    title: "Best Quality",
+    text: "Discover excellence with products crafted to deliver the best quality and performance.",
+  },
+  {
+    icon: Tag,
+    title: "Best Offers",
+    text: "Best price guarantee on top-quality health and wellness products.",
+  },
+  {
+    icon: Lock,
+    title: "Secure Payments",
+    text: "100% safe and secure payment system, ensuring your transactions are safe and protected.",
+  },
+];
+
+const stats = [
+  { value: "500+", label: "Product SKUs" },
+  { value: "20+", label: "Countries served" },
+  { value: "12", label: "Years of experience" },
+  { value: "98%", label: "Client satisfaction" },
+];
+
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <section className="relative overflow-hidden bg-slate-950">
+        <div className="absolute inset-0">
+          <Image
+            src="/images/care-team.jpg"
+            alt="Healthcare professionals"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover opacity-35"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/85 to-slate-950/40" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+
+        <div className="relative mx-auto max-w-7xl px-6 py-24 sm:py-32">
+          <div className="max-w-2xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-4 py-1.5 text-xs font-semibold tracking-[0.2em] text-teal-300 uppercase">
+              We are here for your care
+            </span>
+            <h1 className="mt-6 text-4xl font-bold tracking-tight text-balance text-white sm:text-6xl">
+              Your Partner in Health, Wellness &amp; Innovation
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-300">
+              Discover a diverse selection of high-quality medical devices,
+              skincare products, nutritional supplements and more.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Link
+                href="/products"
+                className="inline-flex items-center gap-2 rounded-full bg-teal-500 px-6 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-teal-400"
+              >
+                Explore Products <ArrowRight className="size-4" />
+              </Link>
+              <Link
+                href="/contact-us"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+              >
+                Contact Us
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="relative border-t border-white/10">
+          <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px bg-white/10 sm:grid-cols-4">
+            {stats.map((s) => (
+              <div key={s.label} className="bg-slate-950 px-6 py-8">
+                <p className="text-3xl font-bold text-teal-400">{s.value}</p>
+                <p className="mt-1 text-sm text-slate-400">{s.label}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-20 dark:bg-slate-950">
+        <div className="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2">
+          <div className="relative">
+            <div className="overflow-hidden rounded-3xl">
+              <Image
+                src="/images/care-team.jpg"
+                alt="ADAA Healthcare Co team"
+                width={1024}
+                height={682}
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="absolute -bottom-6 -right-4 hidden rounded-2xl bg-teal-600 p-6 text-white shadow-xl sm:block">
+              <p className="text-2xl font-bold">{site.registration}</p>
+              <p className="mt-1 text-xs text-teal-100">Registered in Qatar</p>
+            </div>
+          </div>
+
+          <div>
+            <SectionHeading
+              align="left"
+              eyebrow="About us"
+              title="Dedicated to Your Health, Committed to Your Wellness"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <p className="mt-6 text-base leading-relaxed text-slate-600 dark:text-slate-300">
+              ADAA Healthcare Co. is a leading provider of high-quality medical
+              equipment and wellness products. With a strong commitment to
+              innovation and customer satisfaction, we specialise in offering a
+              wide range of reliable healthcare solutions.
+            </p>
+            <div className="mt-8 space-y-4">
+              <p className="flex gap-3 text-slate-700 dark:text-slate-200">
+                <ShieldCheck className="mt-0.5 size-5 shrink-0 text-teal-600" />
+                Quality-assured sourcing with documented batch and expiry
+                traceability.
+              </p>
+              <p className="flex gap-3 text-slate-700 dark:text-slate-200">
+                <Stethoscope className="mt-0.5 size-5 shrink-0 text-teal-600" />
+                Dedicated account support to help you make informed decisions
+                about your health and wellness.
+              </p>
+            </div>
+            <Link
+              href="/about-us"
+              className="mt-9 inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-teal-600 dark:hover:bg-teal-500"
+            >
+              Contact Us <ArrowRight className="size-4" />
+            </Link>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="bg-slate-50 py-20 dark:bg-slate-900">
+        <div className="mx-auto max-w-7xl px-6">
+          <SectionHeading
+            eyebrow="Our Products"
+            title="Trust us to enhance your health and well-being"
+            description="Our curated selection of products is chosen for quality, efficacy and reliability — for clinics, retailers and everyday wellness."
+          />
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {categories.map((c) => (
+              <CategoryCard key={c.slug} category={c} />
+            ))}
+            <Link
+              href="/products"
+              className="group flex flex-col justify-between rounded-3xl border border-dashed border-teal-300 bg-teal-50 p-8 transition-colors hover:bg-teal-100 dark:border-teal-800 dark:bg-teal-950/40 dark:hover:bg-teal-950/70"
+            >
+              <div>
+                <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
+                  View all products
+                </h3>
+                <p className="mt-3 text-sm text-slate-600 dark:text-slate-300">
+                  Explore the complete catalogue across every range we
+                  distribute.
+                </p>
+              </div>
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-teal-700 dark:text-teal-400">
+                Browse catalogue
+                <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+              </span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-20 dark:bg-slate-950">
+        <div className="mx-auto max-w-7xl px-6">
+          <SectionHeading
+            eyebrow="Why choose us"
+            title="Healthcare partnerships built on reliability"
+            description="We support our partners with global logistics, assured quality and transparent commercial terms."
+          />
+          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {usps.map((u) => (
+              <div
+                key={u.title}
+                className="rounded-3xl border border-slate-200 bg-slate-50 p-7 transition-colors hover:border-teal-300 dark:border-slate-800 dark:bg-slate-900"
+              >
+                <span className="grid size-12 place-items-center rounded-2xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
+                  <u.icon className="size-6" />
+                </span>
+                <h3 className="mt-5 text-base font-semibold text-slate-900 dark:text-white">
+                  {u.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  {u.text}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBand />
+    </>
   );
 }

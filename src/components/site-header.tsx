@@ -1,0 +1,167 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import { ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
+
+import { Logo } from "@/components/logo";
+import { categories, navLinks, site } from "@/lib/site";
+import { cn } from "@/lib/utils";
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  const isActive = (href: string) =>
+    href === "/" ? pathname === "/" : pathname.startsWith(href);
+
+  return (
+    <header className="sticky top-0 z-50 w-full">
+      <div className="hidden bg-slate-950 text-slate-300 md:block">
+        <div className="mx-auto flex h-10 max-w-7xl items-center justify-between px-6 text-xs">
+          <p className="flex items-center gap-2">
+            <MapPin className="size-3.5 text-teal-400" />
+            {site.address}
+          </p>
+          <div className="flex items-center gap-6">
+            <a
+              href={`tel:${site.phoneRaw}`}
+              className="flex items-center gap-2 transition-colors hover:text-white"
+            >
+              <Phone className="size-3.5 text-teal-400" />
+              {site.phone}
+            </a>
+            <a
+              href={`mailto:${site.email}`}
+              className="flex items-center gap-2 transition-colors hover:text-white"
+            >
+              <Mail className="size-3.5 text-teal-400" />
+              {site.email}
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className="border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/85">
+        <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-6 py-3">
+          <Link href="/" aria-label={site.name}>
+            <Logo />
+          </Link>
+
+          <nav className="hidden items-center gap-1 lg:flex">
+            {navLinks.map((link) =>
+              link.label === "Products" ? (
+                <div key={link.href} className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+                  <Link
+                    href={link.href}
+                    className={cn(
+                      "flex items-center gap-1 rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                      isActive(link.href)
+                        ? "bg-teal-50 text-teal-700 dark:bg-teal-950/60 dark:text-teal-300"
+                        : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+                    )}
+                  >
+                    {link.label}
+                    <ChevronDown className="size-3.5" />
+                  </Link>
+                  {open && (
+                    <div className="absolute top-full left-0 w-72 pt-2">
+                      <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-xl shadow-slate-900/10 dark:border-slate-800 dark:bg-slate-900">
+                        {categories.map((c) => (
+                          <Link
+                            key={c.slug}
+                            href={`/products/${c.slug}`}
+                            onMouseEnter={() => setOpen(true)}
+                            onMouseLeave={() => setOpen(false)}
+                            className="block rounded-xl px-3 py-2.5 transition-colors hover:bg-teal-50 dark:hover:bg-slate-800"
+                          >
+                            <span className="block text-sm font-semibold text-slate-900 dark:text-white">
+                              {c.name}
+                            </span>
+                            <span className="block text-xs text-slate-500 dark:text-slate-400">
+                              {c.tagline}
+                            </span>
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </div>
+              ) : (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={cn(
+                    "rounded-full px-4 py-2 text-sm font-medium transition-colors",
+                    isActive(link.href)
+                      ? "bg-teal-50 text-teal-700 dark:bg-teal-950/60 dark:text-teal-300"
+                      : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+                  )}
+                >
+                  {link.label}
+                </Link>
+              )
+            )}
+          </nav>
+
+          <div className="flex items-center gap-2">
+            <Link
+              href="/contact-us"
+              className="hidden rounded-full bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-teal-600/25 transition-colors hover:bg-teal-700 sm:inline-flex"
+            >
+              Enquire Now
+            </Link>
+            <button
+              type="button"
+              onClick={() => setMobileOpen((v) => !v)}
+              aria-label="Toggle menu"
+              className="grid size-10 place-items-center rounded-full border border-slate-200 text-slate-700 lg:hidden dark:border-slate-800 dark:text-slate-200"
+            >
+              {mobileOpen ? <X className="size-5" /> : <Menu className="size-5" />}
+            </button>
+          </div>
+        </div>
+
+        {mobileOpen && (
+          <div className="border-t border-slate-200 bg-white px-6 py-4 lg:hidden dark:border-slate-800 dark:bg-slate-950">
+            <nav className="flex flex-col gap-1">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  onClick={() => setMobileOpen(false)}
+                  className="rounded-xl px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800"
+                >
+                  {link.label}
+                </Link>
+              ))}
+              <div className="mt-3 border-t border-slate-200 pt-3 dark:border-slate-800">
+                <p className="mb-2 px-3 text-xs font-semibold tracking-widest text-slate-400 uppercase">
+                  Product Ranges
+                </p>
+                {categories.map((c) => (
+                  <Link
+                    key={c.slug}
+                    href={`/products/${c.slug}`}
+                    onClick={() => setMobileOpen(false)}
+                    className="block rounded-xl px-3 py-2 text-sm text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
+                  >
+                    {c.name}
+                  </Link>
+                ))}
+              </div>
+              <a
+                href={`tel:${site.phoneRaw}`}
+                className="mt-3 flex items-center gap-2 px-3 text-sm font-semibold text-teal-700 dark:text-teal-400"
+              >
+                <Phone className="size-4" /> {site.phone}
+              </a>
+            </nav>
+          </div>
+        )}
+      </div>
+    </header>
+  );
+}
