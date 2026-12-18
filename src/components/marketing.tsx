@@ -24,8 +24,8 @@ export function SectionHeading({
           : "max-w-2xl text-left"
       }
     >
-      <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-teal-600 uppercase dark:text-teal-400">
-        <span className="h-px w-6 bg-teal-500" />
+      <span className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-blue-600 uppercase dark:text-cyan-400">
+        <span className="h-px w-6 bg-cyan-500" />
         {eyebrow}
       </span>
       <h2 className="mt-4 text-3xl font-bold tracking-tight text-balance text-slate-900 sm:text-4xl dark:text-white">
@@ -44,7 +44,7 @@ export function CategoryCard({ category }: { category: Category }) {
   return (
     <Link
       href={`/products/${category.slug}`}
-      className="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-teal-300 hover:shadow-2xl hover:shadow-teal-900/10 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-teal-800"
+      className="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-cyan-300 hover:shadow-2xl hover:shadow-blue-900/10 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-800"
     >
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
@@ -63,7 +63,7 @@ export function CategoryCard({ category }: { category: Category }) {
         <p className="text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           {category.tagline}.
         </p>
-        <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-teal-700 dark:text-teal-400">
+        <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue-700 dark:text-cyan-400">
           Learn more
           <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
         </span>

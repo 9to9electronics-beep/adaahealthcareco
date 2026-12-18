@@ -36,15 +36,15 @@ export function PageHero({
             {crumbs.map((c, i) => (
               <span key={c.href} className="flex items-center gap-1.5">
                 {i > 0 && <ChevronRight className="size-3" />}
-                <Link href={c.href} className="transition-colors hover:text-teal-400">
+                <Link href={c.href} className="transition-colors hover:text-cyan-400">
                   {c.label}
                 </Link>
               </span>
             ))}
           </nav>
         )}
-        <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-teal-400 uppercase">
-          <span className="h-px w-6 bg-teal-500" />
+        <span className="mt-6 inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-cyan-400 uppercase">
+          <span className="h-px w-6 bg-cyan-500" />
           {eyebrow}
         </span>
         <h1 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-balance text-white sm:text-5xl">

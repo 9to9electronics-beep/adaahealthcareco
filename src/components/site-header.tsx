@@ -24,14 +24,14 @@ export function SiteHeader() {
         href={`tel:${site.phoneRaw}`}
         className="flex min-h-8 items-center gap-1.5 font-semibold text-white"
       >
-        <Phone className="size-3.5 text-teal-400" />
+        <Phone className="size-3.5 text-cyan-400" />
         {site.phone}
       </a>
       <a
         href={`mailto:${site.email}`}
         className="flex min-h-8 items-center gap-1.5"
       >
-        <Mail className="size-3.5 text-teal-400" />
+        <Mail className="size-3.5 text-cyan-400" />
         Email us
       </a>
     </div>
@@ -40,7 +40,7 @@ export function SiteHeader() {
       <div className="hidden bg-slate-950 text-slate-300 md:block">
         <div className="mx-auto flex h-10 max-w-7xl items-center justify-between px-6 text-xs">
           <p className="flex items-center gap-2">
-            <MapPin className="size-3.5 text-teal-400" />
+            <MapPin className="size-3.5 text-cyan-400" />
             {site.address}
           </p>
           <div className="flex items-center gap-6">
@@ -48,14 +48,14 @@ export function SiteHeader() {
               href={`tel:${site.phoneRaw}`}
               className="flex items-center gap-2 transition-colors hover:text-white"
             >
-              <Phone className="size-3.5 text-teal-400" />
+              <Phone className="size-3.5 text-cyan-400" />
               {site.phone}
             </a>
             <a
               href={`mailto:${site.email}`}
               className="flex items-center gap-2 transition-colors hover:text-white"
             >
-              <Mail className="size-3.5 text-teal-400" />
+              <Mail className="size-3.5 text-cyan-400" />
               {site.email}
             </a>
           </div>
@@ -70,7 +70,7 @@ export function SiteHeader() {
               <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
                 ADAA
               </span>
-              <span className="text-[11px] font-medium tracking-[0.18em] text-teal-600 uppercase dark:text-teal-400">
+              <span className="text-[11px] font-medium tracking-[0.18em] text-blue-600 uppercase dark:text-cyan-400">
                 Healthcare Co.
               </span>
             </span>
@@ -85,7 +85,7 @@ export function SiteHeader() {
                     className={cn(
                       "flex items-center gap-1 rounded-full px-4 py-2 text-sm font-medium transition-colors",
                       isActive(link.href)
-                        ? "bg-teal-50 text-teal-700 dark:bg-teal-950/60 dark:text-teal-300"
+                        ? "bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-cyan-300"
                         : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
                     )}
                   >
@@ -101,7 +101,7 @@ export function SiteHeader() {
                             href={`/products/${c.slug}`}
                             onMouseEnter={() => setOpen(true)}
                             onMouseLeave={() => setOpen(false)}
-                            className="block rounded-xl px-3 py-2.5 transition-colors hover:bg-teal-50 dark:hover:bg-slate-800"
+                            className="block rounded-xl px-3 py-2.5 transition-colors hover:bg-blue-50 dark:hover:bg-slate-800"
                           >
                             <span className="block text-sm font-semibold text-slate-900 dark:text-white">
                               {c.name}
@@ -122,7 +122,7 @@ export function SiteHeader() {
                   className={cn(
                     "rounded-full px-4 py-2 text-sm font-medium transition-colors",
                     isActive(link.href)
-                      ? "bg-teal-50 text-teal-700 dark:bg-teal-950/60 dark:text-teal-300"
+                      ? "bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-cyan-300"
                       : "text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800"
                   )}
                 >
@@ -135,7 +135,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-2">
             <Link
               href="/contact-us"
-              className="hidden min-h-11 items-center rounded-full bg-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-teal-600/25 transition-colors hover:bg-teal-700 sm:inline-flex"
+              className="hidden min-h-11 items-center rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/25 transition-colors hover:bg-blue-700 sm:inline-flex"
             >
               Enquire Now
             </Link>
@@ -180,7 +180,7 @@ export function SiteHeader() {
               </div>
               <a
                 href={`tel:${site.phoneRaw}`}
-                className="mt-3 flex min-h-11 items-center gap-2 px-3 text-sm font-semibold text-teal-700 dark:text-teal-400"
+                className="mt-3 flex min-h-11 items-center gap-2 px-3 text-sm font-semibold text-blue-700 dark:text-cyan-400"
               >
                 <Phone className="size-4" /> {site.phone}
               </a>

@@ -45,7 +45,7 @@ export default function ContactPage() {
                   key={d.label}
                   className="flex gap-4 rounded-2xl border border-slate-200 p-5 dark:border-slate-800"
                 >
-                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-blue-600/10 text-blue-600 dark:text-cyan-400">
                     <d.icon className="size-5" />
                   </span>
                   <div>
@@ -55,7 +55,7 @@ export default function ContactPage() {
                     {d.href ? (
                       <a
                         href={d.href}
-                        className="mt-1 block break-all text-sm font-medium text-slate-900 hover:text-teal-600 dark:text-white dark:hover:text-teal-400"
+                        className="mt-1 block break-all text-sm font-medium text-slate-900 hover:text-blue-600 dark:text-white dark:hover:text-cyan-400"
                       >
                         {d.value}
                       </a>
@@ -73,7 +73,7 @@ export default function ContactPage() {
               href={site.whatsapp}
               target="_blank"
               rel="noreferrer"
-              className="mt-6 inline-flex items-center gap-2 rounded-full border border-teal-600/30 bg-teal-50 px-5 py-3 text-sm font-semibold text-teal-700 transition-colors hover:bg-teal-100 dark:bg-teal-950/40 dark:text-teal-400"
+              className="mt-6 inline-flex items-center gap-2 rounded-full border border-blue-600/30 bg-blue-50 px-5 py-3 text-sm font-semibold text-blue-700 transition-colors hover:bg-cyan-100 dark:bg-blue-950/40 dark:text-cyan-400"
             >
               <MessageCircle className="size-4" /> Chat on WhatsApp
             </a>

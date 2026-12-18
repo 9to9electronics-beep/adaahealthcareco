@@ -55,7 +55,7 @@ export default function PrivacyPage() {
             {sections.map((s, i) => (
               <section key={s.title}>
                 <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
-                  <span className="mr-3 text-teal-600">{String(i + 1).padStart(2, "0")}.</span>
+                  <span className="mr-3 text-blue-600">{String(i + 1).padStart(2, "0")}.</span>
                   {s.title}
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">

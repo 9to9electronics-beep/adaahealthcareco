@@ -62,7 +62,7 @@ export default function HomePage() {
 
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:py-32">
           <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-4 py-1.5 text-xs font-semibold tracking-[0.2em] text-teal-300 uppercase">
+            <span className="inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-4 py-1.5 text-xs font-semibold tracking-[0.2em] text-cyan-300 uppercase">
               We are here for your care
             </span>
             <h1 className="mt-6 text-[2rem] font-bold tracking-tight text-balance text-white sm:text-5xl lg:text-6xl">
@@ -75,7 +75,7 @@ export default function HomePage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link
                 href="/products"
-                className="inline-flex items-center gap-2 min-h-11 rounded-full bg-teal-500 px-6 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-teal-400"
+                className="inline-flex items-center gap-2 min-h-11 rounded-full bg-cyan-500 px-6 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-cyan-400"
               >
                 Explore Products <ArrowRight className="size-4" />
               </Link>
@@ -93,7 +93,7 @@ export default function HomePage() {
           <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px bg-white/10 sm:grid-cols-4">
             {stats.map((s) => (
               <div key={s.label} className="bg-slate-950 px-4 py-6 sm:px-6 sm:py-8">
-                <p className="text-2xl font-bold text-teal-400 sm:text-3xl">{s.value}</p>
+                <p className="text-2xl font-bold text-cyan-400 sm:text-3xl">{s.value}</p>
                 <p className="mt-1 text-sm text-slate-400">{s.label}</p>
               </div>
             ))}
@@ -113,9 +113,9 @@ export default function HomePage() {
                 className="h-full w-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-6 -right-4 hidden rounded-2xl bg-teal-600 p-6 text-white shadow-xl sm:block">
+            <div className="absolute -bottom-6 -right-4 hidden rounded-2xl bg-blue-600 p-6 text-white shadow-xl sm:block">
               <p className="text-2xl font-bold">{site.registration}</p>
-              <p className="mt-1 text-xs text-teal-100">Registered in Qatar</p>
+              <p className="mt-1 text-xs text-cyan-100">Registered in Qatar</p>
             </div>
           </div>
 
@@ -133,19 +133,19 @@ export default function HomePage() {
             </p>
             <div className="mt-8 space-y-4">
               <p className="flex gap-3 text-slate-700 dark:text-slate-200">
-                <ShieldCheck className="mt-0.5 size-5 shrink-0 text-teal-600" />
+                <ShieldCheck className="mt-0.5 size-5 shrink-0 text-blue-600" />
                 Quality-assured sourcing with documented batch and expiry
                 traceability.
               </p>
               <p className="flex gap-3 text-slate-700 dark:text-slate-200">
-                <Stethoscope className="mt-0.5 size-5 shrink-0 text-teal-600" />
+                <Stethoscope className="mt-0.5 size-5 shrink-0 text-blue-600" />
                 Dedicated account support to help you make informed decisions
                 about your health and wellness.
               </p>
             </div>
             <Link
               href="/about-us"
-              className="mt-9 inline-flex items-center gap-2 min-h-11 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-teal-600 dark:hover:bg-teal-500"
+              className="mt-9 inline-flex items-center gap-2 min-h-11 rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-cyan-500"
             >
               Contact Us <ArrowRight className="size-4" />
             </Link>
@@ -166,7 +166,7 @@ export default function HomePage() {
             ))}
             <Link
               href="/products"
-              className="group flex flex-col justify-between rounded-3xl border border-dashed border-teal-300 bg-teal-50 p-8 transition-colors hover:bg-teal-100 dark:border-teal-800 dark:bg-teal-950/40 dark:hover:bg-teal-950/70"
+              className="group flex flex-col justify-between rounded-3xl border border-dashed border-cyan-300 bg-blue-50 p-8 transition-colors hover:bg-cyan-100 dark:border-blue-800 dark:bg-blue-950/40 dark:hover:bg-blue-950/70"
             >
               <div>
                 <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
@@ -177,7 +177,7 @@ export default function HomePage() {
                   distribute.
                 </p>
               </div>
-              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-teal-700 dark:text-teal-400">
+              <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-700 dark:text-cyan-400">
                 Browse catalogue
                 <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
               </span>
@@ -197,9 +197,9 @@ export default function HomePage() {
             {usps.map((u) => (
               <div
                 key={u.title}
-                className="rounded-3xl border border-slate-200 bg-slate-50 p-7 transition-colors hover:border-teal-300 dark:border-slate-800 dark:bg-slate-900"
+                className="rounded-3xl border border-slate-200 bg-slate-50 p-7 transition-colors hover:border-cyan-300 dark:border-slate-800 dark:bg-slate-900"
               >
-                <span className="grid size-12 place-items-center rounded-2xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
+                <span className="grid size-12 place-items-center rounded-2xl bg-blue-600/10 text-blue-600 dark:text-cyan-400">
                   <u.icon className="size-6" />
                 </span>
                 <h3 className="mt-5 text-base font-semibold text-slate-900 dark:text-white">

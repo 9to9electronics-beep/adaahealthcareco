@@ -55,14 +55,14 @@ export default function ProductsPage() {
                 "Dedicated account managers for ongoing orders",
               ].map((item) => (
                 <li key={item} className="flex gap-3 text-slate-700 dark:text-slate-200">
-                  <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-teal-600" />
+                  <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-blue-600" />
                   {item}
                 </li>
               ))}
             </ul>
             <Link
               href="/contact-us"
-              className="mt-9 inline-flex items-center gap-2 rounded-full bg-teal-600 px-4 sm:px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal-700"
+              className="mt-9 inline-flex items-center gap-2 rounded-full bg-blue-600 px-4 sm:px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
             >
               Request a catalogue <ArrowRight className="size-4" />
             </Link>

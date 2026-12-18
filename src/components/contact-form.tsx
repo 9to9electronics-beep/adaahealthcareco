@@ -54,12 +54,12 @@ export function ContactForm() {
   };
 
   const field =
-    "w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-base sm:text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-400 focus:border-teal-500 focus:ring-2 focus:ring-teal-500/20 dark:border-slate-800 dark:bg-slate-900 dark:text-white";
+    "w-full rounded-xl border border-slate-200 bg-white px-4 py-3 text-base sm:text-sm text-slate-900 outline-none transition-colors placeholder:text-slate-400 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20 dark:border-slate-800 dark:bg-slate-900 dark:text-white";
 
   if (status === "sent") {
     return (
-      <div className="rounded-3xl border border-teal-200 bg-teal-50 p-10 text-center dark:border-teal-900 dark:bg-teal-950/40">
-        <span className="mx-auto grid size-14 place-items-center rounded-2xl bg-teal-600 text-white">
+      <div className="rounded-3xl border border-cyan-200 bg-blue-50 p-10 text-center dark:border-blue-900 dark:bg-blue-950/40">
+        <span className="mx-auto grid size-14 place-items-center rounded-2xl bg-blue-600 text-white">
           <Send className="size-6" />
         </span>
         <h3 className="mt-5 text-xl font-semibold text-slate-900 dark:text-white">
@@ -82,7 +82,7 @@ export function ContactForm() {
               message: "",
             });
           }}
-          className="mt-6 text-sm font-semibold text-teal-700 hover:underline dark:text-teal-400"
+          className="mt-6 text-sm font-semibold text-blue-700 hover:underline dark:text-cyan-400"
         >
           Send another enquiry
         </button>
@@ -202,7 +202,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-7 inline-flex w-full items-center justify-center gap-2 min-h-12 rounded-full bg-teal-600 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-teal-700 disabled:opacity-60"
+        className="mt-7 inline-flex w-full items-center justify-center gap-2 min-h-12 rounded-full bg-blue-600 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700 disabled:opacity-60"
       >
         {status === "sending" ? (
           <>

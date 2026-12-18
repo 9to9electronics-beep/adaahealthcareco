@@ -25,7 +25,7 @@ export function SiteFooter() {
               target="_blank"
               rel="noreferrer"
               aria-label="Facebook"
-              className="grid size-9 place-items-center rounded-full border border-slate-800 transition-colors hover:border-teal-500 hover:text-teal-400"
+              className="grid size-9 place-items-center rounded-full border border-slate-800 transition-colors hover:border-cyan-500 hover:text-cyan-400"
             >
               <Facebook className="size-4" />
             </a>
@@ -34,7 +34,7 @@ export function SiteFooter() {
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
-              className="grid size-9 place-items-center rounded-full border border-slate-800 transition-colors hover:border-teal-500 hover:text-teal-400"
+              className="grid size-9 place-items-center rounded-full border border-slate-800 transition-colors hover:border-cyan-500 hover:text-cyan-400"
             >
               <Instagram className="size-4" />
             </a>
@@ -46,10 +46,10 @@ export function SiteFooter() {
             Useful Links
           </h3>
           <ul className="mt-5 space-y-3 text-sm">
-            <li><Link className="break-all hover:text-teal-400" href="/about-us">About Us</Link></li>
-            <li><Link className="break-all hover:text-teal-400" href="/products">Products</Link></li>
-            <li><Link className="break-all hover:text-teal-400" href="/contact-us">Contact Us</Link></li>
-            <li><Link className="break-all hover:text-teal-400" href="/privacy-policy">Privacy Policy</Link></li>
+            <li><Link className="break-all hover:text-cyan-400" href="/about-us">About Us</Link></li>
+            <li><Link className="break-all hover:text-cyan-400" href="/products">Products</Link></li>
+            <li><Link className="break-all hover:text-cyan-400" href="/contact-us">Contact Us</Link></li>
+            <li><Link className="break-all hover:text-cyan-400" href="/privacy-policy">Privacy Policy</Link></li>
           </ul>
         </div>
 
@@ -60,7 +60,7 @@ export function SiteFooter() {
           <ul className="mt-5 space-y-3 text-sm">
             {categories.map((c) => (
               <li key={c.slug}>
-                <Link className="break-all hover:text-teal-400" href={`/products/${c.slug}`}>
+                <Link className="break-all hover:text-cyan-400" href={`/products/${c.slug}`}>
                   {c.name}
                 </Link>
               </li>
@@ -74,19 +74,19 @@ export function SiteFooter() {
           </h3>
           <ul className="mt-5 space-y-4 text-sm">
             <li className="flex gap-3">
-              <Phone className="mt-0.5 size-4 shrink-0 text-teal-400" />
-              <a href={`tel:${site.phoneRaw}`} className="break-all hover:text-teal-400">
+              <Phone className="mt-0.5 size-4 shrink-0 text-cyan-400" />
+              <a href={`tel:${site.phoneRaw}`} className="break-all hover:text-cyan-400">
                 {site.phone}
               </a>
             </li>
             <li className="flex gap-3">
-              <Mail className="mt-0.5 size-4 shrink-0 text-teal-400" />
-              <a href={`mailto:${site.email}`} className="break-all hover:text-teal-400">
+              <Mail className="mt-0.5 size-4 shrink-0 text-cyan-400" />
+              <a href={`mailto:${site.email}`} className="break-all hover:text-cyan-400">
                 {site.email}
               </a>
             </li>
             <li className="flex gap-3">
-              <MapPin className="mt-0.5 size-4 shrink-0 text-teal-400" />
+              <MapPin className="mt-0.5 size-4 shrink-0 text-cyan-400" />
               <span className="break-words">{site.address}</span>
             </li>
           </ul>
@@ -99,7 +99,7 @@ export function SiteFooter() {
             © {new Date().getFullYear()} {site.name}. All Rights Reserved.
           </p>
           <p>
-            <a href={site.domain} className="break-all hover:text-teal-400">
+            <a href={site.domain} className="break-all hover:text-cyan-400">
               {site.domain}
             </a>
           </p>

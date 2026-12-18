@@ -60,8 +60,8 @@ export default function AboutPage() {
               Trust us to be your reliable partner in enhancing both personal and
               professional care.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-4 rounded-2xl border border-teal-200 bg-teal-50 p-5 dark:border-teal-900 dark:bg-teal-950/40">
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-teal-600 text-white">
+            <div className="mt-8 flex flex-wrap items-center gap-4 rounded-2xl border border-cyan-200 bg-blue-50 p-5 dark:border-blue-900 dark:bg-blue-950/40">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-blue-600 text-white">
                 <BadgeCheck className="size-6" />
               </span>
               <div>
@@ -80,7 +80,7 @@ export default function AboutPage() {
       <section className="bg-slate-50 py-16 sm:py-20 dark:bg-slate-900">
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2">
           <div className="rounded-3xl border border-slate-200 bg-white p-9 dark:border-slate-800 dark:bg-slate-950">
-            <span className="grid size-12 place-items-center rounded-2xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
+            <span className="grid size-12 place-items-center rounded-2xl bg-blue-600/10 text-blue-600 dark:text-cyan-400">
               <Compass className="size-6" />
             </span>
             <h3 className="mt-6 text-xl font-semibold text-slate-900 dark:text-white">
@@ -95,7 +95,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="rounded-3xl border border-slate-200 bg-white p-9 dark:border-slate-800 dark:bg-slate-950">
-            <span className="grid size-12 place-items-center rounded-2xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
+            <span className="grid size-12 place-items-center rounded-2xl bg-blue-600/10 text-blue-600 dark:text-cyan-400">
               <Eye className="size-6" />
             </span>
             <h3 className="mt-6 text-xl font-semibold text-slate-900 dark:text-white">
@@ -123,7 +123,7 @@ export default function AboutPage() {
                 key={u.title}
                 className="rounded-3xl border border-slate-200 bg-slate-50 p-7 dark:border-slate-800 dark:bg-slate-900"
               >
-                <span className="grid size-12 place-items-center rounded-2xl bg-teal-600/10 text-teal-600 dark:text-teal-400">
+                <span className="grid size-12 place-items-center rounded-2xl bg-blue-600/10 text-blue-600 dark:text-cyan-400">
                   <u.icon className="size-6" />
                 </span>
                 <h3 className="mt-5 text-base font-semibold text-slate-900 dark:text-white">
