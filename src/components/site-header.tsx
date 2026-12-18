@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { ChevronDown, Mail, MapPin, Menu, Phone, X } from "lucide-react";
 
-import { Logo } from "@/components/logo";
+import { LogoMark } from "@/components/logo";
 import { categories, navLinks, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -46,8 +46,16 @@ export function SiteHeader() {
 
       <div className="border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/85">
         <div className="mx-auto flex h-18 max-w-7xl items-center justify-between gap-6 px-6 py-3">
-          <Link href="/" aria-label={site.name}>
-            <Logo />
+          <Link href="/" aria-label={site.name} className="flex items-center gap-2.5">
+            <LogoMark size={40} />
+            <span className="flex flex-col leading-none">
+              <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
+                ADAA
+              </span>
+              <span className="text-[11px] font-medium tracking-[0.18em] text-teal-600 uppercase dark:text-teal-400">
+                Healthcare Co.
+              </span>
+            </span>
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex">

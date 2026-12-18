@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
 
-import { Logo } from "@/components/logo";
+import { LogoFull } from "@/components/logo";
 import { categories, site } from "@/lib/site";
 
 export function SiteFooter() {
@@ -9,7 +9,7 @@ export function SiteFooter() {
     <footer className="bg-slate-950 text-slate-300">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Logo className="[&_span]:text-white" />
+          <LogoFull className="w-40" />
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">
             We are committed to delivering innovative and reliable healthcare
             solutions, with a strong presence across medical devices,
