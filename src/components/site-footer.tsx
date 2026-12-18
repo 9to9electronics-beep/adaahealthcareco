@@ -16,7 +16,8 @@ export function SiteFooter() {
             pharmaceuticals, nutritional supplements and skincare.
           </p>
           <p className="mt-4 text-xs text-slate-500">
-            {site.name} | {site.registration} | {site.secondaryAddress}
+            {site.name} | {site.registration} | Est. {site.established} |{" "}
+            {site.secondaryAddress}
           </p>
           <div className="mt-5 flex gap-3">
             <a

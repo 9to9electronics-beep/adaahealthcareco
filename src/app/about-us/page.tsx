@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Compass, Eye, Globe2, Lock, Sparkles, Tag } from "lucide-react";
+import { BadgeCheck, Compass, Eye, Globe2, Lock, Sparkles, Tag } from "lucide-react";
 
 import { CtaBand } from "@/components/cta-band";
 import { PageHero } from "@/components/page-hero";
@@ -60,6 +60,19 @@ export default function AboutPage() {
               Trust us to be your reliable partner in enhancing both personal and
               professional care.
             </p>
+            <div className="mt-8 flex flex-wrap items-center gap-4 rounded-2xl border border-teal-200 bg-teal-50 p-5 dark:border-teal-900 dark:bg-teal-950/40">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-teal-600 text-white">
+                <BadgeCheck className="size-6" />
+              </span>
+              <div>
+                <p className="text-base font-semibold text-slate-900 dark:text-white">
+                  Established in {site.established}
+                </p>
+                <p className="mt-0.5 text-sm text-slate-600 dark:text-slate-300">
+                  Registered in Qatar — {site.registration}
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

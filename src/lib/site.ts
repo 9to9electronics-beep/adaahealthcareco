@@ -13,6 +13,7 @@ export const site = {
   address:
     "Bldg No 213, Floor 1, Block 3, Street 330, Zone 44, Doha, Qatar",
   registration: "C.R. No 202663",
+  established: "2024",
   secondaryAddress: "Zone 44, Doha, Qatar",
   socials: {
     facebook: "https://www.facebook.com/adaahealthcareco",

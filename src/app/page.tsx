@@ -40,7 +40,7 @@ const usps = [
 const stats = [
   { value: "500+", label: "Product SKUs" },
   { value: "20+", label: "Countries served" },
-  { value: "12", label: "Years of experience" },
+  { value: site.established, label: "Established in Qatar" },
   { value: "98%", label: "Client satisfaction" },
 ];
 
