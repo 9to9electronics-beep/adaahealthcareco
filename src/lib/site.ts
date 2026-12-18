@@ -11,9 +11,9 @@ export const site = {
   whatsapp: "https://wa.me/97477371964",
   email: "info@adaahealthcareco.com",
   address:
-    "Office No 2/B, Ground Floor, Building No 76, Street No 362, Area 34, Doha, Qatar",
+    "Bldg No 213, Floor 1, Block 3, Street 330, Zone 44, Doha, Qatar",
   registration: "C.R. No 202663",
-  secondaryAddress: "Al Fadala, Madina Khalifa City South",
+  secondaryAddress: "Zone 44, Doha, Qatar",
   socials: {
     facebook: "https://www.facebook.com/adaahealthcareco",
     instagram: "https://www.instagram.com/adaahealthcareco",
