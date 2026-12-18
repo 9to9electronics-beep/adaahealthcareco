@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { ContactForm } from "@/components/contact-form";
@@ -79,18 +78,6 @@ export default function ContactPage() {
               <MessageCircle className="size-4" /> Chat on WhatsApp
             </a>
 
-            <figure className="mt-6 overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800">
-              <Image
-                src="/images/address-card.jpg"
-                alt={`ADAA Healthcare Co. address card — ${site.address}`}
-                width={1384}
-                height={853}
-                className="h-auto w-full object-cover"
-              />
-              <figcaption className="px-5 py-3 text-xs text-slate-500 dark:text-slate-400">
-                Address card — {site.address}
-              </figcaption>
-            </figure>
           </div>
 
           <ContactForm />
