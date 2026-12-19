@@ -28,6 +28,7 @@ export type Category = {
   tagline: string;
   description: string;
   image: string;
+  imageAlt: string;
   features: string[];
 };
 
@@ -42,6 +43,7 @@ export const categories: Category[] = [
     description:
       "Explore our extensive selection of medical devices designed to enhance healthcare and ensure accurate, effective treatment. Each device meets rigorous standards of accuracy and reliability to support healthcare professionals and individuals alike.",
     image: `${IMG}/medical-devices.jpg`,
+    imageAlt: "Stethoscope, gloves, syringe and surgical instruments on a sterile tray",
     features: [
       "Diagnostic and monitoring equipment",
       "Calibrated for clinical accuracy",
@@ -57,6 +59,7 @@ export const categories: Category[] = [
     description:
       "Discover our comprehensive selection of trusted medicines, carefully sourced from approved suppliers to ensure quality, efficacy and regulatory compliance across every batch we distribute.",
     image: `${IMG}/medicine.jpg`,
+    imageAlt: "Bottle of pharmaceutical tablets",
     features: [
       "Sourced from approved manufacturers",
       "Batch-tracked and quality verified",
@@ -72,6 +75,7 @@ export const categories: Category[] = [
     description:
       "Enhance your well-being with premium nutritional supplements crafted to support your health and vitality — vitamins, minerals and wellness formulations for modern lifestyles.",
     image: `${IMG}/supplements.jpg`,
+    imageAlt: "Assorted nutritional supplement capsules",
     features: [
       "Clinically informed dosages",
       "Vegan and vegetarian friendly options",
@@ -87,6 +91,7 @@ export const categories: Category[] = [
     description:
       "Transform your skincare offering with premium products crafted for exceptional quality and results — solutions that cater to every skincare need, from daily care to targeted treatment.",
     image: `${IMG}/skincare.jpg`,
+    imageAlt: "Skincare tube and cosmetics on a clean towel",
     features: [
       "Dermatologist-tested formulas",
       "Targeted serums and moisturisers",
@@ -102,6 +107,7 @@ export const categories: Category[] = [
     description:
       "Our exclusive range of derma cosmetics is designed to meet the highest standards of skin health and beauty, delivering professional-grade results for aesthetic practitioners and clients alike.",
     image: `${IMG}/derma.jpg`,
+    imageAlt: "Flatlay of derma cosmetics and beauty products",
     features: [
       "Professional-grade active ingredients",
       "Designed for clinical aesthetics",

@@ -7,12 +7,14 @@ export function PageHero({
   title,
   description,
   image,
+  imageAlt = "",
   crumbs = [],
 }: {
   eyebrow: string;
   title: string;
   description?: string;
   image?: string;
+  imageAlt?: string;
   crumbs?: { href: string; label: string }[];
 }) {
   return (
@@ -21,7 +23,7 @@ export function PageHero({
         <div className="absolute inset-0">
           <Image
             src={image}
-            alt=""
+            alt={imageAlt}
             fill
             priority
             sizes="100vw"

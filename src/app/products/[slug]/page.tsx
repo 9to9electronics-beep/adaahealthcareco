@@ -45,6 +45,7 @@ export default async function CategoryPage({
         title={category.tagline}
         description={category.description}
         image={category.image}
+        imageAlt={category.imageAlt}
         crumbs={[
           { href: "/", label: "Home" },
           { href: "/products", label: "Products" },
@@ -82,7 +83,7 @@ export default async function CategoryPage({
           <div className="overflow-hidden rounded-3xl">
             <Image
               src={category.image}
-              alt={category.name}
+              alt={category.imageAlt}
               width={1024}
               height={682}
               className="h-full w-full object-cover"
