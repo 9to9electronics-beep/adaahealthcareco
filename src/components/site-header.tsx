@@ -70,8 +70,8 @@ export function SiteHeader() {
               <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
                 ADAA
               </span>
-              <span className="text-[11px] font-medium tracking-[0.18em] text-blue-600 uppercase dark:text-cyan-400">
-                Healthcare Co.
+              <span className="text-[11px] font-semibold tracking-[0.18em] text-blue-600 uppercase dark:text-cyan-400">
+                Healthcare
               </span>
             </span>
           </Link>
