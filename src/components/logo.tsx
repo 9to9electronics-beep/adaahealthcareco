@@ -16,7 +16,10 @@ export function LogoMark({
       width={size}
       height={size}
       priority
-      className={cn("object-contain", className)}
+      className={cn(
+        "object-contain drop-shadow-sm transition-transform group-hover:scale-105",
+        className,
+      )}
     />
   );
 }

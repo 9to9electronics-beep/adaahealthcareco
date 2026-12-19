@@ -64,14 +64,14 @@ export function SiteHeader() {
 
       <div className="border-b border-slate-200/80 bg-white/85 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/85">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 md:h-18 md:gap-6 md:px-6">
-          <Link href="/" aria-label={site.name} className="flex items-center gap-2.5">
-            <LogoMark size={40} />
+          <Link href="/" aria-label={site.name} className="group flex items-center gap-2.5">
+            <LogoMark size={42} />
             <span className="flex flex-col leading-none">
-              <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white">
+              <span className="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white">
                 ADAA
               </span>
-              <span className="text-[11px] font-semibold tracking-[0.18em] text-blue-600 uppercase dark:text-cyan-400">
-                Healthcare
+              <span className="text-[11px] font-bold tracking-[0.16em] text-blue-600 uppercase dark:text-cyan-400">
+                Healthcare Trading
               </span>
             </span>
           </Link>

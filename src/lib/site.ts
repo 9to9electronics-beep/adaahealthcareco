@@ -1,6 +1,6 @@
 export const site = {
-  name: "ADAA Healthcare Co.",
-  shortName: "ADAA",
+  name: "ADAA Healthcare Trading",
+  shortName: "ADAA Healthcare Trading",
   domain: "adaahealthcareco.com",
   url: "https://adaahealthcareco.com",
   tagline: "Your Partner in Health, Wellness & Innovation",
