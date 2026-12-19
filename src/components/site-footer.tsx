@@ -9,7 +9,9 @@ export function SiteFooter() {
     <footer className="bg-slate-950 text-slate-300">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 md:py-16 lg:grid-cols-4">
         <div>
-          <LogoFull className="w-40" />
+          <div className="inline-flex rounded-2xl bg-white p-3 shadow-lg shadow-black/20">
+            <LogoFull className="w-40" />
+          </div>
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">
             We are committed to delivering innovative and reliable healthcare
             solutions, with a strong presence across medical devices,
