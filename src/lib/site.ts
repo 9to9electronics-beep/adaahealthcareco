@@ -75,7 +75,8 @@ export const categories: Category[] = [
     description:
       "Enhance your well-being with premium nutritional supplements crafted to support your health and vitality — vitamins, minerals and wellness formulations for modern lifestyles.",
     image: `${IMG}/supplements.jpg`,
-    imageAlt: "Assorted nutritional supplement capsules",
+    imageAlt:
+      "Supplement bottles, capsules, tablets and powder alongside fresh ingredients",
     features: [
       "Clinically informed dosages",
       "Vegan and vegetarian friendly options",
