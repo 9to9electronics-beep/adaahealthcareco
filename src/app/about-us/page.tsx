@@ -1,3 +1,4 @@
+import { assetUrl } from "@/lib/assets";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { BadgeCheck, Compass, Eye, Globe2, Lock, Sparkles, Tag } from "lucide-react";
@@ -33,7 +34,7 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2">
           <div className="overflow-hidden rounded-3xl">
             <Image
-              src="/images/lab.jpg"
+              src={assetUrl("/images/lab.jpg")}
               alt="ADAA Healthcare Co."
               width={1024}
               height={682}

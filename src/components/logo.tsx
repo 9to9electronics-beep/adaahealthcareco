@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { cn } from "@/lib/utils";
+import { assetUrl } from "@/lib/assets";
 
 export function LogoMark({
   className,
@@ -11,7 +12,7 @@ export function LogoMark({
 }) {
   return (
     <Image
-      src="/images/adaa-mark.png"
+      src={assetUrl("/images/adaa-mark.png")}
       alt="ADAA Healthcare Co. logo"
       width={size}
       height={size}
@@ -27,7 +28,7 @@ export function LogoMark({
 export function LogoFull({ className }: { className?: string }) {
   return (
     <Image
-      src="/images/adaa-logo.png"
+      src={assetUrl("/images/adaa-logo.png")}
       alt="ADAA Healthcare Co."
       width={180}
       height={173}

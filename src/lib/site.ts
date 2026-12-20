@@ -1,3 +1,5 @@
+import { assetUrl } from "@/lib/assets";
+
 export const site = {
   name: "ADAA Healthcare Trading",
   shortName: "ADAA Healthcare Trading",
@@ -32,7 +34,7 @@ export type Category = {
   features: string[];
 };
 
-const IMG = "/images";
+const IMG = assetUrl("/images");
 
 export const categories: Category[] = [
   {

@@ -1,3 +1,4 @@
+import { assetUrl } from "@/lib/assets";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -50,7 +51,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-slate-950">
         <div className="absolute inset-0">
           <Image
-            src="/images/hero.jpg"
+            src={assetUrl("/images/hero.jpg")}
             alt="Healthcare professionals"
             fill
             priority
@@ -106,7 +107,7 @@ export default function HomePage() {
           <div className="relative">
             <div className="overflow-hidden rounded-3xl">
               <Image
-                src="/images/about.jpg"
+                src={assetUrl("/images/about.jpg")}
                 alt="ADAA Healthcare Co team"
                 width={1024}
                 height={682}
