@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [master, main]
+    branches: [main, master]
   workflow_dispatch:
 
 permissions:
@@ -20,11 +20,10 @@ jobs:
     env:
       NEXT_OUTPUT: export
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
-          cache: bun
+          node-version: 22
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
