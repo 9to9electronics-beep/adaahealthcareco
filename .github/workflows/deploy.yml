@@ -34,7 +34,9 @@ jobs:
         id: base
         run: |
           name="${GITHUB_REPOSITORY#*/}"
-          if [ "$name" = "github.io" ] || [ "${name##*.}" = "github.io" ]; then
+          if [ -f public/CNAME ]; then
+            echo "base_path=" >> "$GITHUB_OUTPUT"
+          elif [ "${name##*.}" = "github.io" ]; then
             echo "base_path=" >> "$GITHUB_OUTPUT"
           else
             echo "base_path=/$name" >> "$GITHUB_OUTPUT"
