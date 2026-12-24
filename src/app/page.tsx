@@ -114,10 +114,6 @@ export default function HomePage() {
                 className="h-full w-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-6 -right-4 hidden rounded-2xl bg-blue-600 p-6 text-white shadow-xl sm:block">
-              <p className="text-2xl font-bold">{site.registration}</p>
-              <p className="mt-1 text-xs text-cyan-100">Registered in Qatar</p>
-            </div>
           </div>
 
           <div>
